@@ -1,0 +1,17 @@
+{
+  "ricette": [
+    {
+      "id": "napoletana-8h",
+      "nome": "Pizza napoletana in giornata (8h)",
+      "note": "Farina Caputo Nuvola",
+      "pesoPanettoDefault": 250,
+      "panettiDefault": 4,
+      "ingredienti": [
+        { "nome": "Farina Caputo Nuvola", "g": 620 },
+        { "nome": "Acqua", "g": 400 },
+        { "nome": "Sale", "g": 13 },
+        { "nome": "Lievito fresco", "g": 1.3 }
+      ]
+    }
+  ]
+}
