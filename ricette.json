@@ -12,6 +12,20 @@
         { "nome": "Sale", "g": 13 },
         { "nome": "Lievito secco", "g": 0.5 }
       ]
+    },
+    {
+      "id": "pizza-in-teglia-24h",
+      "nome": "Pizza in teglia 24h",
+      "note": "Farina Caputo Rossa",
+      "pesoPanettoDefault": 747,
+      "panettiDefault": 2,
+      "ingredienti": [
+        { "nome": "Farina", "g": 810 },
+        { "nome": "Acqua", "g": 650 },
+        { "nome": "Sale", "g": 18 },
+        { "nome": "Lievito fresco", "g": 4 },
+        { "nome": "Olio", "g": 12 }
+      ]
     }
   ]
 }
