@@ -26,6 +26,19 @@
         { "nome": "Lievito fresco", "g": 4 },
         { "nome": "Olio", "g": 12 }
       ]
+    },
+    {
+      "id": "pizza-napoletana-24h",
+      "nome": "Pizza napoletana 24h",
+      "note": "Farina nuvola",
+      "pesoPanettoDefault": 250,
+      "panettiDefault": 4,
+      "ingredienti": [
+        { "nome": "Farina", "g": 1000 },
+        { "nome": "Acqua", "g": 670 },
+        { "nome": "Sale", "g": 25 },
+        { "nome": "Lievito fresco", "g": 1.5 }
+      ]
     }
   ]
 }
