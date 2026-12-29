@@ -39,6 +39,20 @@
         { "nome": "Sale", "g": 25 },
         { "nome": "Lievito fresco", "g": 1.5 }
       ]
+    },
+    {
+      "id": "impasto-72-capodanno",
+      "nome": "Impasto 72% capodanno",
+      "note": "Idratazione 72%, con olio",
+      "pesoPanettoDefault": 250,
+      "panettiDefault": 4,
+      "ingredienti": [
+        { "nome": "Farina", "g": 567.5 },
+        { "nome": "Acqua", "g": 408.6 },
+        { "nome": "Sale", "g": 12.6 },
+        { "nome": "Lievito fresco", "g": 2.8 },
+        { "nome": "Olio", "g": 8.4 }
+      ]
     }
   ]
 }
