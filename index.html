@@ -38,6 +38,9 @@
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
+  /* .row impone display:flex e vincerebbe sull'attributo hidden */
+  [hidden] { display: none !important; }
+
   body {
     margin: 0;
     padding: 0 16px calc(48px + env(safe-area-inset-bottom));
